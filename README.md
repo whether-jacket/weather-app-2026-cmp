@@ -20,3 +20,54 @@ https://github.com/user-attachments/assets/c832ff3a-3a8b-434a-abe5-572fc12ae999
 
 
 Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html)…
+
+
+### Build and Run Android Application
+
+To build and run the development version of the Android app, use the run configuration from the run widget
+in your IDE’s toolbar or build it directly from the terminal:
+- on macOS/Linux
+  ```shell
+  ./gradlew :composeApp:assembleDebug
+  ```
+- on Windows
+  ```shell
+  .\gradlew.bat :composeApp:assembleDebug
+  ```
+
+### Build and Run Web Application
+
+To build and run the development version of the web app, use the run configuration from the run widget
+in your IDE's toolbar or run it directly from the terminal:
+- for the Wasm target (faster, modern browsers):
+  - on macOS/Linux
+    ```shell
+    ./gradlew :composeApp:wasmJsBrowserDevelopmentRun
+    ```
+  - on Windows
+    ```shell
+    .\gradlew.bat :composeApp:wasmJsBrowserDevelopmentRun
+    ```
+- for the JS target (slower, supports older browsers):
+  - on macOS/Linux
+    ```shell
+    ./gradlew :composeApp:jsBrowserDevelopmentRun
+    ```
+  - on Windows
+    ```shell
+    .\gradlew.bat :composeApp:jsBrowserDevelopmentRun
+    ```
+
+### Build and Run iOS Application
+
+To build and run the development version of the iOS app, use the run configuration from the run widget
+in your IDE’s toolbar or open the [/iosApp](./iosApp) directory in Xcode and run it from there.
+
+---
+
+Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html),
+[Compose Multiplatform](https://github.com/JetBrains/compose-multiplatform/#compose-multiplatform),
+[Kotlin/Wasm](https://kotl.in/wasm/)…
+
+We would appreciate your feedback on Compose/Web and Kotlin/Wasm in the public Slack channel [#compose-web](https://slack-chats.kotlinlang.org/c/compose-web).
+If you face any issues, please report them on [YouTrack](https://youtrack.jetbrains.com/newIssue?project=CMP).
